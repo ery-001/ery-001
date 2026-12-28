@@ -1,40 +1,83 @@
-# Erioluwa Ajayi
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Erioluwa Ajayi, DevOps and Software Engineer. I build applications and the pipelines that ship them.">
+</picture>
+</p>
 
-**DevOps & Software Engineer** in Abuja, Nigeria. I build applications and the pipelines that ship them.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ajayiery"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/ery-001/genesis-devdeploy"><img src="https://img.shields.io/badge/See_DevDeploy-1A7F37?style=for-the-badge&logo=github&logoColor=white" alt="See DevDeploy"></a>
+</p>
 
 - Software Engineer at **Pavilion Labs**
 - Co-founder of **MedPatch**, a patent-pending wearable patch for disease detection
-- Open to DevOps, platform and software engineering roles
+- Based in Abuja, Nigeria, and **open to DevOps, platform and software engineering roles**
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ajayiery)
+## 🚀 Featured: [DevDeploy](https://github.com/ery-001/genesis-devdeploy)
 
-## Featured project
+**An internal developer platform that takes a GitHub repository to a running app on Kubernetes.**
 
-### [DevDeploy](https://github.com/ery-001/genesis-devdeploy)
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,postgres,redis,docker,kubernetes,prometheus,grafana" height="40" alt="Built with FastAPI, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Prometheus and Grafana">
 
-An internal developer platform that takes a GitHub repository to a running app on Kubernetes.
+<table>
+  <tr>
+    <td><b>Deploys</b></td>
+    <td>Git push to Docker build to Kubernetes rollout on a local kind cluster, with health probes and rollback</td>
+  </tr>
+  <tr>
+    <td><b>Security</b></td>
+    <td>Signed webhooks, encrypted secrets, audit logs and role-based access</td>
+  </tr>
+  <tr>
+    <td><b>Monitoring</b></td>
+    <td>Prometheus metrics, alert rules and a Grafana dashboard</td>
+  </tr>
+  <tr>
+    <td><b>Packaging</b></td>
+    <td>A Helm chart for the API, worker and database migrations</td>
+  </tr>
+</table>
 
-- **Deploys:** Git push to Docker build to Kubernetes rollout on a local kind cluster, with health probes and rollback
-- **Security:** signed webhooks, encrypted secrets, audit logs and role-based access
-- **Monitoring:** Prometheus metrics, alert rules and a Grafana dashboard
-- **Packaging:** a Helm chart for the API, worker and database migrations
+## 🧩 More projects
 
-Built with FastAPI, Next.js, PostgreSQL and Redis.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ery-001/hand-wrist-fracture-detection">Fracture detection</a></h3>
+      <p>Flags abnormal hand and wrist X-rays and shows why with Grad-CAM heatmaps. For research only.</p>
+      <img src="https://skillicons.dev/icons?i=py,tensorflow" height="32" alt="Python and TensorFlow">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ery-001/project-management-system">Promage</a></h3>
+      <p>A project management API with roles, time logs and live task updates over WebSockets.</p>
+      <img src="https://skillicons.dev/icons?i=py,django" height="32" alt="Python and Django">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ery-001/Authentication-BasicAuth-SImpleJWT">Authentication API</a></h3>
+      <p>Sign-up with email verification, JWT login and password reset.</p>
+      <img src="https://skillicons.dev/icons?i=py,django" height="32" alt="Python and Django">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ery-001/my-portfolio">Portfolio</a></h3>
+      <p>One field of particles becomes each project as you scroll.</p>
+      <img src="https://skillicons.dev/icons?i=nextjs,ts,threejs" height="32" alt="Next.js, TypeScript and three.js">
+    </td>
+  </tr>
+</table>
 
-## More projects
+## 🛠️ Tools I use
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Hand and wrist fracture detection](https://github.com/ery-001/hand-wrist-fracture-detection) | Flags abnormal X-rays and shows why with Grad-CAM heatmaps (research only) | Python, TensorFlow, DenseNet121 |
-| [Promage](https://github.com/ery-001/project-management-system) | Project management API with roles, time logs and live task updates | Django REST, WebSockets |
-| [Authentication API](https://github.com/ery-001/Authentication-BasicAuth-SImpleJWT) | Sign-up with email verification, JWT login and password reset | Django REST |
-| [Portfolio](https://github.com/ery-001/my-portfolio) | My portfolio site, where one field of particles becomes each project as you scroll | Next.js, three.js, GSAP |
+**DevOps and cloud**
 
-## Tools I use
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,aws,terraform,ansible,linux,prometheus,grafana&perline=10" alt="Docker, Kubernetes, Jenkins, GitHub Actions, AWS, Terraform, Ansible, Linux, Prometheus and Grafana">
 
-- **CI/CD and containers:** Docker, Kubernetes, Helm, Jenkins, GitHub Actions
-- **Cloud and infrastructure:** AWS, Terraform, Ansible, Linux
-- **Monitoring:** Prometheus, Grafana
-- **Languages:** Python, TypeScript, JavaScript, SQL, PHP, C++
-- **Frameworks:** FastAPI, Django, Node.js, Express, React, React Native, Next.js
-- **Databases:** PostgreSQL, MongoDB, MySQL, Redis
+**Languages and frameworks**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,php,cpp,fastapi,django,nodejs,express,react,nextjs&perline=11" alt="Python, TypeScript, JavaScript, PHP, C++, FastAPI, Django, Node.js, Express, React and Next.js">
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" alt="PostgreSQL, MongoDB, MySQL and Redis">
